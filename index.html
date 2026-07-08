@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Controle de Erros de Armazenagem</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📦 Controle de Erros de Armazenagem</h1>
+<p>CD Farmácia</p>
+
+</header>
+
+
+<div class="painel">
+
+<div class="card">
+<h2 id="total">0</h2>
+<p>Total de erros</p>
+</div>
+
+
+<div class="card">
+<h2 id="quantidade">0</h2>
+<p>Erros de quantidade</p>
+</div>
+
+
+<div class="card">
+<h2 id="endereco">0</h2>
+<p>Endereço incorreto</p>
+</div>
+
+
+</div>
+
+
+
+<main>
+
+
+<h2>Registrar Novo Erro</h2>
+
+
+<form id="form">
+
+
+<label>Data</label>
+<input type="date" id="data" required>
+
+
+<label>Nome</label>
+<input type="text" id="nome" placeholder="Nome do colaborador" required>
+
+
+
+<label>Tipo de Erro</label>
+
+<select id="tipo">
+
+
+<option>Quantidade inferior da nota</option>
+
+<option>Quantidade inferior a quantidade desalocada</option>
+
+<option>Padrão incorreto</option>
+
+<option>Endereço incorreto</option>
+
+<option>Antibiótico local incorreto</option>
+
+<option>Psicotrópico local incorreto</option>
+
+
+</select>
+
+
+
+<label>Observação</label>
+
+<textarea id="observacao"
+placeholder="Descreva o ocorrido"></textarea>
+
+
+
+<button>
+Salvar Erro
+</button>
+
+
+</form>
+
+
+
+<h2>Histórico de Erros</h2>
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>Data</th>
+<th>Nome</th>
+<th>Erro</th>
+<th>Observação</th>
+
+</tr>
+
+</thead>
+
+
+<tbody id="tabela">
+
+</tbody>
+
+
+</table>
+
+
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
